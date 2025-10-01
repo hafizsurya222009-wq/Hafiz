@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasi Goreng Senja</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin:0; padding:0; background-color:#fff8f0;">
+
+  <!-- Header -->
+  <table width="100%" cellspacing="0" cellpadding="20" style="background-color:#ff914d; color:white;">
+    <tr>
+      <td align="center">
+        <h1 style="margin:0;">🍳 Nasi Goreng Senja</h1>
+        <p style="margin:0;">Lezat, hangat, dan penuh rasa nostalgia</p>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Hero Section -->
+  <table width="100%" cellspacing="0" cellpadding="20">
+    <tr>
+      <td align="center">
+        <img src="https://via.placeholder.com/600x300" alt="Nasi Goreng Senja" style="max-width:100%; border-radius:10px;">
+        <h2>Spesial Nasi Goreng Senja</h2>
+        <p>Rasakan kelezatan nasi goreng khas kami dengan bumbu rempah pilihan, cocok dinikmati di sore hingga malam hari.</p>
+        <a href="https://wa.me/6281234567890" target="_blank">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="50">
+        </a>
+        <p>Pesan sekarang via WhatsApp</p>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Menu Section -->
+  <table width="100%" cellspacing="0" cellpadding="20" style="background-color:#fff0e0;">
+    <tr>
+      <td colspan="3" align="center">
+        <h2>Menu Favorit Kami</h2>
+      </td>
+    </tr>
+    <tr align="center">
+      <td>
+        <img src="https://via.placeholder.com/200" alt="Menu 1" style="border-radius:8px;"><br>
+        <b>Nasi Goreng Original</b><br>
+        Rp15.000
+      </td>
+      <td>
+        <img src="https://via.placeholder.com/200" alt="Menu 2" style="border-radius:8px;"><br>
+        <b>Nasi Goreng Spesial</b><br>
+        Rp20.000
+      </td>
+      <td>
+        <img src="https://via.placeholder.com/200" alt="Menu 3" style="border-radius:8px;"><br>
+        <b>Nasi Goreng Seafood</b><br>
+        Rp25.000
+      </td>
+    </tr>
+  </table>
+
+  <!-- Footer -->
+  <table width="100%" cellspacing="0" cellpadding="20" style="background-color:#ff914d; color:white;">
+    <tr>
+      <td align="center">
+        <p>&copy; 2025 Nasi Goreng Senja | Dibuat dengan ❤️</p>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
